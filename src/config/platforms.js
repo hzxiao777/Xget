@@ -227,6 +227,7 @@ export const PLATFORMS = {
   'cr-suse': 'https://registry.suse.com',
   'cr-opensuse': 'https://registry.opensuse.org',
   'cr-gitpod': 'https://registry.gitpod.io'
+	'ip-anyrouter': 'https://anyrouter.top'
 };
 
 /**
